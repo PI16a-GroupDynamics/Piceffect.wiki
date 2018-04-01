@@ -27,6 +27,6 @@ Piceffect - это проект приложения, позволяющего �
 # Разработчики
 | Name | Username | Роли в проекте |
 |-|-|-|
-| Дмитрий Пыльцов | [dmitrypyltsov](https://github.com/dmitrypyltsov) | Программист, менеджер проекта, дизайнер |
+| Дмитрий Пыльцов | [dmitrypyltsov](https://github.com/PI16a-GroupDynamics/Piceffect/wiki/Дмитрий-Пыльцов) | Программист, менеджер проекта, дизайнер |
 | Юрий Капков | [yourchick](https://github.com/yourchick) | Программист, специалист по маркетингу, тестировщик |
 | Анна Серёженко | [annaserozhenko](https://github.com/annaserozhenko) | Программист, бизнес-аналитик, тестировщик |
